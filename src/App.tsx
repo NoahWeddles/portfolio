@@ -20,7 +20,7 @@ export default function App() {
             </div>
             {/* right side */}
             <div className="right w-full h-full bg">
-
+                
             </div>
         </div>
     </>
