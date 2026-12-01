@@ -9,19 +9,21 @@ export default function App() {
                 <div className="name-title text-4xl font-bold">
                     <FunText text={"Noah Weddles"}/>
                 </div>
-                <h2 className="swe-title text-2xl text-gray-600">
+                <h2 className="swe-title text-xl">
                     Software Engineer
                 </h2>
-                <h2 className="location-title text-2xs text-gray-600 italic">
+                <h2 className="location-title text-3xs italic">
                     Yuba City, California, US
                 </h2>
                 <p className="description text-xl">
-                    Im a software engineer who likes graphics programming and web dev
+                    I'm a software engineer who likes graphics programming and web development.
                 </p>
             </div>
             {/* right side */}
             <div className="right w-full h-full bg">
+                <div className="bg-amber-50 h-40 w-full">
 
+                </div>
             </div>
         </div>
     </>
