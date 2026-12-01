@@ -8,7 +8,7 @@ type Character = {
 }
 
 const RADIUS = 80
-const PUSH = 2
+const PUSH = 10
 const SPRING = 0.08
 const DAMPING = 0.82
 
