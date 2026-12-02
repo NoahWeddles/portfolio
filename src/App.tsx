@@ -20,7 +20,7 @@ export default function App() {
                           Yuba City, California, US
                       </h2>
                       <p className="description text-md mr-2">
-                          Im a software engineer who likes graphics programming and web development. I'm currently attending Yuba City High School.
+                          Im a software engineer who likes graphics programming and web development. 
                       </p>
                 </div>
 
@@ -32,7 +32,9 @@ export default function App() {
 
             {/* right side */}
             <div className="right w-full h-full bg">
+                <div className="bg-amber-50 h-40 w-full">
 
+                </div>
             </div>
         </div>
     </>
